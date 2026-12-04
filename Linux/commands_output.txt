@@ -1,0 +1,13 @@
+Linux Commands Output
+
+Note: This file will contain actual command outputs collected
+from a Linux environment.
+
+Commands to execute:
+
+1. ls -la ~
+2. ps aux | head -10
+3. df -h
+4. free -h
+
+Output will be added after running these commands in Linux.
